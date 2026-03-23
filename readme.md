@@ -101,6 +101,9 @@ DELETE /delete/:id     -> Delete password
 ### Edit / Update Feature
 ![Edit Password](./screenshots/edited.png)
 
+### Database
+![Edit Password](./screenshots/mongodb.png)
+
 ---
 
 ##  Key Highlights
